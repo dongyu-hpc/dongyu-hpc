@@ -2,7 +2,7 @@
 
 This is Dongyu. I am currently working in robotics.
 
-My current projects mainly focus on sensor fusion and long-horizon memory for minimizing drifts. 
+My current projects mainly focus on sensor fusion and long-horizon memory for minimizing drifts. These projects build a vision towards a multi-channel, faster, and stronger robot foundations.
 
 I mainly work on general robot platform especially with robot arm. However I am also actively seeking for opportunities working on continuum robots.
 
