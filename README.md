@@ -4,6 +4,12 @@ This is Dongyu. I am currently working in robotics.
 
 My current projects mainly focus on sensor fusion and long-horizon memory for minimizing drifts. These projects build a vision towards a multi-channel, faster, and stronger robot foundations.
 
+- Work1 👉 []()
+- Work2 👉 []()
+- Work3 👉 []()
+- Work4 👉 []()
+- Work5 👉 []()
+
 I mainly work on general robot platform especially with robot arm. However I am also actively seeking for opportunities working on continuum robots, where I can foresee some interesting proprioception issues will emerge inside.
 
 <!--
