@@ -10,7 +10,7 @@ My current projects mainly focus on sensor fusion and long-horizon memory for mi
 - Work4 👉 []()
 - Work5 👉 []()
 
-I mainly work on general robot platform especially with robot arm. However I am also actively seeking for opportunities working on continuum robots, where I can foresee some interesting proprioception issues will emerge inside.
+I mainly work on general robot platform especially with robot arm. However I am also actively seeking for opportunities working on continuum robots, where I can foresee some interesting proprioception topics.
 
 <!--
 My works include:
