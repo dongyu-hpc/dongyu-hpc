@@ -1,26 +1,6 @@
 ## Hi there 👋
 <!--
-This is Dongyu. I am currently working in robotics.
 
-My current projects mainly focus on sensor fusion and long-horizon memory for minimizing drifts. These projects build a vision towards a multi-channel, faster, and stronger robot foundations.
-
-- Work1 👉 []()
-- Work2 👉 []()
-- Work3 👉 []()
-- Work4 👉 []()
-- Work5 👉 []()
-
-I mainly work on general robot platform especially with robot arm. I also wish to extend to soft robotics.
--->
-<!--
-My works include:
-- Long-horizon context memory for robot arm manipulation 👉 []()
-- Subtask segmentation 👉 []()
-- Paralleled real-time chunking for smooth manipulation 👉 []()
-- Semi-supervised learning for novel class discovery 👉 []()
-- Sensor fusion and uncertainty quantification 👉 []()
-
-And my long term goal is to develop micro robot and continuum robot.
 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dongyu-hpc/dongyu-hpc/output/github-contribution-grid-snake-dark.svg">
