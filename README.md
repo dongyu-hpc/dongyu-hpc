@@ -1,4 +1,7 @@
 ## Hi there 👋
+
+# ALL THE PUBLIC REPOS AND MY SELF-INTRODUCTION ARE JUST IN TEST AND NOT VALID (THEY ARE ALL HALF FINISHED).
+
 <!--
 
 -->
@@ -29,11 +32,11 @@ This is Dongyu. I am currently working in robotics.
 
 My current projects mainly focus on sensor fusion and long-horizon memory for minimizing drifts. These projects build a vision towards a multi-channel, faster, and stronger robot foundations.
 
-- Work1 👉 []()
-- Work2 👉 []()
-- Work3 👉 []()
-- Work4 👉 []()
-- Work5 👉 []()
+- Work1 👉 [FOM](https://github.com/dongyu-hpc/FOM_LongHorizon_Memory)
+- Work2 👉 [Tracker-SLAM](https://github.com/dongyu-hpc/ProbTracker-SLAM)
+- Work3 👉 [LW-RTC](https://github.com/dongyu-hpc/Lightweight_Inpainting_RTC)
+- Work4 👉 [STS_Gating](https://github.com/dongyu-hpc/STS-Gating)
+- Work5 👉 [Articulated-Manipulation](https://github.com/dongyu-hpc/Articulated-Manipulation)
 
 I mainly work on general robot platform especially with robot arm. I also wish to extend to soft robotics.
 -->
