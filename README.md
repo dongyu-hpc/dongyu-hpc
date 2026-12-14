@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 This is Dongyu. I am currently working in robotics.
 
-My current projects mainly focus on sensor fusion and long-horizon memory for minimizing drifts. These projects build a vision towards a multi-channel, faster, and stronger robot foundations.
+My current projects mainly focus on software-hardware co-design for robotics (perception, control, planning, actuation, ..; and I don't focus too much on structure currently).
 
 - Work1 👉 [FOM](https://github.com/dongyu-hpc/FOM_LongHorizon_Memory)
 - Work2 👉 [Tracker-SLAM](https://github.com/dongyu-hpc/ProbTracker-SLAM)
