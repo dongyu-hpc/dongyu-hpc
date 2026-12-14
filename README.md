@@ -1,10 +1,5 @@
 ## Hi there 👋
 
-# I AM TESTING MY PAGE SO SOME PROJECTS ARE STILL NOT FINISHED
-
-<!--
-
--->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dongyu-hpc/dongyu-hpc/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dongyu-hpc/dongyu-hpc/output/github-contribution-grid-snake.svg">
