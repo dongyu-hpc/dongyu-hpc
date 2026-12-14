@@ -27,6 +27,8 @@ This is Dongyu. I mainly work on visual odometry for robotics.
 
 My current projects mainly focus on software-hardware co-design for robotics (perception, control, planning, actuation, ..).
 
+I also work on learning-based control.
+
 - Work1 👉 [FOM](https://github.com/dongyu-hpc/FOM_LongHorizon_Memory)
 - Work2 👉 [Tracker-SLAM](https://github.com/dongyu-hpc/ProbTracker-SLAM)
 - Work3 👉 [LW-RTC](https://github.com/dongyu-hpc/Lightweight_Inpainting_RTC)
