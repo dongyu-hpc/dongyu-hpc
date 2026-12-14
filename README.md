@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-This is Dongyu. I am currently working in robotics.
+This is Dongyu. I mainly work on visual odometry for robotics. 
 
 My current projects mainly focus on software-hardware co-design for robotics (perception, control, planning, actuation, ..).
 
