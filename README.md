@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
+<!--
 This is Dongyu. I mainly work on visual odometry for robotics. 
 
 My current projects mainly focus on software-hardware co-design for robotics (perception, control, planning, actuation, ..).
@@ -35,3 +35,4 @@ I also work on learning-based control.
 - Work4 👉 [STS_Gating](https://github.com/dongyu-hpc/STS-Gating)
 - Work5 👉 [Articulated-Manipulation](https://github.com/dongyu-hpc/Articulated-Manipulation)
 - Work6 👉 [Set-Calibr]()
+-->
